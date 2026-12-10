@@ -77,14 +77,14 @@ button,select,input{font:inherit;color:inherit}
 @keyframes kb{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.14) translate3d(-2%,-1.5%,0)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,9,.62) 0%,rgba(11,10,9,.25) 28%,rgba(11,10,9,.55) 52%,rgba(11,10,9,.9) 100%);pointer-events:none}
 .hero .in{position:absolute;left:0;right:0;bottom:calc(var(--bar-h) + 26px);z-index:5}
-.hero .in>*{opacity:0;transform:translateY(18px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.hero .in>*{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease-out),transform .7s var(--ease-out)}
 .hero.go .in>*{opacity:1;transform:none}
-.hero.go .in>*:nth-child(2){transition-delay:.12s}.hero.go .in>*:nth-child(3){transition-delay:.24s}
-.hero.go .in>*:nth-child(4){transition-delay:.36s}.hero.go .in>*:nth-child(5){transition-delay:.48s}.hero.go .in>*:nth-child(6){transition-delay:.6s}
+.hero.go .in>*:nth-child(2){transition-delay:.05s}.hero.go .in>*:nth-child(3){transition-delay:.14s}
+.hero.go .in>*:nth-child(4){transition-delay:.2s}.hero.go .in>*:nth-child(5){transition-delay:.26s}.hero.go .in>*:nth-child(6){transition-delay:.3s}
 .eyebrow{display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,.82)}
 .eyebrow::before{content:"";width:22px;height:1px;background:rgba(255,255,255,.6)}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,7.8vw,52px);line-height:1.34;margin:12px 0 14px;letter-spacing:-.01em;text-wrap:balance}
-.hero h1 u{text-decoration:none;background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 2px no-repeat;transition:background-size 1.1s .9s ease}
+.hero h1 u{text-decoration:none;background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 2px no-repeat;transition:background-size .9s .6s var(--ease-out)}
 .hero.go h1 u{background-size:100% 2px}
 .hero .lead b{display:block;font-weight:700;margin-bottom:4px}
 .hero .lead{font-size:16px;color:#f2efe9;max-width:640px}
@@ -372,6 +372,7 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
     </div>
   </div>
 </section>
+<script>requestAnimationFrame(function(){document.querySelector('.hero').classList.add('go')})</script>
 
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="메뉴">
   <button class="menu-btn close" type="button">닫기</button>
@@ -650,7 +651,7 @@ const HERO_VIDEO={p:{mp4:'',webm:''},l:{mp4:'',webm:''}};
 
 (function(){
   const hero=document.querySelector('.hero');
-  requestAnimationFrame(()=>setTimeout(()=>hero.classList.add('go'),250));
+  requestAnimationFrame(()=>hero.classList.add('go'));
   const v=document.getElementById('heroVideo'), mq=matchMedia('(max-width: 767px)');
   let cur='';
   function pick(){
