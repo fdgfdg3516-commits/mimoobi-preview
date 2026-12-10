@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
 <!-- 12/10 hook-261210-c 미리보기 (개발팀 아이템 596).
-     문구: data-copy="C.." = 작가 최종본(작가최종_미무비홈_261210.md) 그대로 / class="tmp" data-copy="N.." = 새 임시 문구(미무비홈_새문구_261210c.md, 작가 검수 대기).
+     문구: data-copy="C.." = 작가 최종본(작가최종_미무비홈_261210.md) 그대로 / data-copy="N.." = 작가 최종본 c안(작가최종_미무비홈_261210c.md), N50 도 작가 1안 (미무비홈_새문구_261210c.md, 작가 검수 대기).
      주소 끝에 ?copy 를 붙이면 임시 문구에 점선이 보임. -->
 <style>
 :root{
@@ -252,7 +252,7 @@ a[aria-disabled="true"]{opacity:.45;pointer-events:none}
 .look .cap{font-size:15px;color:var(--sub);margin-top:16px}
 
 /* ⑧ 정성 줄 (어두운) */
-.lines{padding:104px 0 96px}
+.lines{padding:72px 0 96px}
 .lines .fill{margin:0 0 70px}
 .lines .fill:last-child{margin-bottom:0}
 
@@ -365,7 +365,7 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
 <symbol id="i-camera" viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M8.5 7l1.5-2.5h4L15.5 7"/><circle cx="12" cy="13" r="3.2"/></symbol>
 </defs></svg>
-<a class="skip" href="#book">날짜·인원 고르기로 바로 가기</a>
+<a class="skip" href="#book">날짜·인원 고르기로 가기</a>
 
 <!-- ① 첫 화면: 영상(영상팀 파일 오기 전에는 실제 큰 룸 사진이 천천히 움직임) -->
 <div class="hero-wrap" id="top">
@@ -387,33 +387,33 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
         </a>
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer">메뉴</button>
       </div>
-      <p class="notice"><strong class="tmp" data-copy="N01">룸 예약</strong><span class="tmp" data-copy="N02">작은 룸 7명 · 큰 룸 12명</span><a href="#price" class="tmp" data-copy="N03">룸 가격 보기 →</a></p>
+      <p class="notice"><strong data-copy="N01">최대 인원</strong><span data-copy="N02">작은 룸 7명·큰 룸 12명</span><a href="#price" data-copy="N03">가격 보기 →</a></p>
     </div>
   </div>
 
   <div class="in wrap">
-    <p class="eyebrow tmp" data-copy="N04">일산 밤리단길 중식 · 풍산역 1번 출구 약 7분</p>
+    <p class="eyebrow" data-copy="N04">풍산역 1번 출구에서 걸어서 약 7분</p>
     <h1 data-copy="C01">가족 모임, 우리끼리 <u>편히 앉을 방</u>이 있을까요?</h1>
     <div class="lead">
       <b data-copy="C02">작은 룸은 7명까지, 큰 룸은 12명까지 앉을 수 있어요.</b>
       <span>헬렌스타인과 같은 건물 1층입니다.</span>
     </div>
     <ul class="trust" aria-label="네이버에서 확인한 숫자">
-      <li><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span class="tmp" data-copy="N05">네이버 별점 4.82</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span class="tmp" data-copy="N06">네이버 리뷰 2,063</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-dish"/></svg><span class="tmp" data-copy="N07">“음식이 맛있어요” 1,841</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><span class="tmp" data-copy="N08">룸 2개 · 7명 · 12명</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg><span class="tmp" data-copy="N50">셰프 경력 20년</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span data-copy="N05">네이버 별점 4.82</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span data-copy="N06">리뷰 2,063개</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-dish"/></svg><span data-copy="N07">맛있어요 1,841번</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><span data-copy="N08">문 닫히는 룸 2개</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg><span data-copy="N50">셰프 경력 20년</span></li>
     </ul>
-    <p class="trust-src tmp" data-copy="N09">네이버 숫자는 2026년 12월 10일 23:46 화면 기준</p>
+    <p class="trust-src" data-copy="N09">12월 10일 23:46 네이버 플레이스 기준</p>
     <div class="cta">
-      <a class="pill white" href="tel:07042778880"><svg class="ico" viewBox="0 0 24 24" fill="#c2185b" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="tmp" data-copy="N10">전화로 바로 상담 070-4277-8880</span></a>
-      <a class="pill line" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span class="tmp" data-copy="N11">네이버로 바로 예약하기 →</span></a>
+      <a class="pill white" href="tel:07042778880"><svg class="ico" viewBox="0 0 24 24" fill="#c2185b" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-copy="N10">전화로 상담하기 070-4277-8880</span></a>
+      <a class="pill line" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span data-copy="N11">날짜 골라 예약하기 →</span></a>
     </div>
   </div>
   <div class="in2 wrap">
-    <p class="tmp" data-copy="N47">큰 룸은 <strong>12명까지</strong>,<br>작은 룸은 <strong>7명까지</strong> 앉습니다.</p>
-    <a class="pill white" href="tel:07042778880"><span class="tmp" data-copy="N48">전화로 룸 물어보기</span></a>
+    <p data-copy="N47">큰 룸 <strong>12명까지</strong>,<br>작은 룸 <strong>7명까지</strong></p>
+    <a class="pill white" href="tel:07042778880"><span data-copy="N48">룸 전화 상담</span></a>
   </div>
 </section>
 </div>
@@ -425,19 +425,19 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
 </div>
 
 <main>
-  <nav class="tabs" aria-label="바로 가기">
+  <nav class="tabs" aria-label="구역 이동">
     <ul>
-      <li><a href="#need" data-spy="need" class="tmp" data-copy="N12">자리</a></li>
-      <li><a href="#proof" data-spy="proof" class="tmp" data-copy="N13">후기</a></li>
-      <li><a href="#price" data-spy="price" class="tmp" data-copy="N14">가격</a></li>
-      <li><a href="#book" data-spy="book" class="tmp" data-copy="N15">예약</a></li>
+      <li><a href="#need" data-spy="need" data-copy="N12">자리</a></li>
+      <li><a href="#proof" data-spy="proof" data-copy="N13">후기</a></li>
+      <li><a href="#price" data-spy="price" data-copy="N14">가격</a></li>
+      <li><a href="#book" data-spy="book" data-copy="N15">예약</a></li>
     </ul>
   </nav>
 
   <!-- ② 어떤 자리를 찾으세요 (2x2) -->
   <section class="sec cream need" id="need">
     <div class="wrap">
-      <h2 class="h2 center rv tmp" data-copy="N16">어떤 자리를 찾으세요?</h2>
+      <h2 class="h2 center rv" data-copy="N16">어떤 자리를 찾으세요?</h2>
       <div class="grid rv">
         <a class="tile" href="#book" data-kind="small"><img src="images/room-small-720.jpg" width="720" height="900" alt="작은 룸 테이블" loading="lazy"><div class="t"><h3>작은 룸 <span aria-hidden="true">→</span></h3><p>최대 7명</p><p class="won">월~금 15만 원 · 토·일 20만 원</p></div></a>
         <a class="tile" href="#book" data-kind="big"><img src="images/room-large-720.jpg" width="720" height="900" alt="큰 룸, 긴 테이블" loading="lazy"><div class="t"><h3>큰 룸 <span aria-hidden="true">→</span></h3><p>최대 12명 (10명까지 추천)</p><p class="won">월~금 20만 원 · 토·일 25만 원</p></div></a>
@@ -446,7 +446,7 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
       </div>
       <p class="small center" style="margin-top:12px;font-size:13.5px;color:var(--sub)">룸 금액은 최소 이용 금액(룸에서 드신 음식·술·음료 합계)입니다.</p>
       <div class="after rv">
-        <a class="pill dark" href="tel:07042778880"><span class="tmp" data-copy="N17">어느 자리가 맞을지 전화로 물어보기</span> <span aria-hidden="true">→</span></a>
+        <a class="pill dark" href="tel:07042778880"><span data-copy="N17">자리 고민되면 전화로 상담하기</span></a>
         <p class="small">매주 수요일은 쉽니다.</p>
       </div>
     </div>
@@ -455,7 +455,7 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
 
   <!-- ③ 걱정 → 지키는 것 -->
   <section class="dark" id="worry">
-    <div class="wrap worry-hd"><h2 class="h2 rv tmp" data-copy="N18">중식 모임, 이런 점이<br>가장 신경 쓰입니다</h2></div>
+    <div class="wrap worry-hd"><h2 class="h2 rv" data-copy="N18">모임 자리 고를 때<br>먼저 보는 네 가지</h2></div>
   </section>
   <section class="sec" style="padding-top:72px">
     <div class="wrap narrow">
@@ -474,7 +474,7 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
   <section class="cream statement">
     <div class="wrap narrow">
       <p class="fill">아름다울 미(美)는 맛을 뜻하기도 합니다. 美無比, <span class="key">견줄 수 없는 맛을 내겠다는 이름입니다.</span></p>
-      <a class="pill dark" href="#book"><span class="tmp" data-copy="N19">날짜·인원 골라 보기</span> <span aria-hidden="true">→</span></a>
+      <a class="pill dark" href="#book"><span data-copy="N19">날짜·인원 고르기</span></a>
     </div>
   </section>
 
@@ -504,8 +504,8 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
         <div aria-live="polite"><p class="sum" id="bk-sum"></p><p class="money" id="bk-money"></p></div>
       </form>
       <div class="cta rv">
-        <a class="pill white" id="go-tel" href="tel:07042778880"><span class="tmp" data-copy="N20">전화로 물어보기</span></a>
-        <a class="pill line" id="go-naver" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span class="tmp" data-copy="N21">네이버로 예약하기</span></a>
+        <a class="pill white" id="go-tel" href="tel:07042778880"><span data-copy="N20">전화하기</span></a>
+        <a class="pill line" id="go-naver" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span data-copy="N21">네이버로 예약하기</span></a>
       </div>
       <p class="note rv"><span data-copy="C14">누르면 고르신 내용이 복사돼요. DM이나 요청 사항 칸에 붙여 넣어 주세요.</span> <a href="https://ig.me/m/mi_moo_bi" id="go-dm" target="_blank" rel="noopener" style="text-decoration:underline">인스타 DM</a></p>
     </div>
@@ -522,10 +522,10 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
         <div class="stat"><small>“재료가 신선해요”</small><b data-count="1078">1,078</b></div>
         <div class="stat"><small>“친절해요”</small><b data-count="774">774</b></div>
         <div class="stat"><small>“매장이 넓어요”</small><b data-count="741">741</b></div>
-        <div class="stat"><small class="tmp" data-copy="N22">참여한 손님</small><b data-count="1657">1,657</b><b style="font-size:0"></b><i style="font-style:normal;color:var(--on-dark)">명</i></div>
+        <div class="stat"><small data-copy="N22">참여한 손님</small><b data-count="1657">1,657</b><b style="font-size:0"></b><i style="font-style:normal;color:var(--on-dark)">명</i></div>
       </div>
       <p class="src rv">2026년 12월 10일 23:46, 네이버 플레이스 방문자 리뷰 화면 기준</p>
-      <div class="more rv"><a class="pill line" href="https://m.place.naver.com/restaurant/1145448705/review/visitor" target="_blank" rel="noopener"><span class="tmp" data-copy="N23">네이버에서 후기 전체 보기</span></a></div>
+      <div class="more rv"><a class="pill line" href="https://m.place.naver.com/restaurant/1145448705/review/visitor" target="_blank" rel="noopener"><span data-copy="N23">네이버 후기 모두 보기</span></a></div>
     </div>
     <div class="marquee" aria-hidden="true"><div class="track">
       <span>작은 룸 7명</span><span>큰 룸 12명</span><span>예약금 3만 원, 계산 때 차감</span><span>풍산역 1번 출구 약 7분</span><span>헬렌스타인과 같은 건물 1층</span><span>매주 수요일 휴무</span>
@@ -554,6 +554,7 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
   </section>
 
   <!-- ⑧ 정성 줄 (스크롤로 채워짐) -->
+  <div class="curve up" style="--to:var(--ink);background:#fff"></div>
   <section class="dark lines">
     <div class="wrap narrow">
       <p class="fill"><span class="key">손질도 육수도</span> 주방에서 직접,</p>
@@ -564,7 +565,7 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
   <!-- ⑨ 가게 모습 카드 -->
   <section class="sec ess">
     <div class="wrap">
-      <h2 class="h2 rv tmp" data-copy="N24">눈으로 먼저 확인하세요</h2>
+      <h2 class="h2 rv" data-copy="N24">오기 전에 볼 세 가지</h2>
       <div class="cards">
         <article class="rv"><div class="ph"><img src="images/kitchen-wok-720.jpg" width="720" height="900" alt="웍에 불이 오른 주방" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg>주방</h3><p>손질도 육수도 주방에서 직접, 볶는 건 주문이 들어온 뒤에.</p></article>
         <article class="rv"><div class="ph"><img src="images/room-large-720.jpg" width="720" height="900" alt="큰 룸" loading="lazy"></div><h3><svg class="ic" aria-hidden="true"><use href="#i-door"/></svg>룸</h3><p>작은 룸은 7명, 큰 룸은 12명까지 앉으실 수 있어요. 이용 시간은 2시간 30분입니다.</p></article>
@@ -585,8 +586,8 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
       </div>
       <p class="rule rv"><strong>디너 코스는 1인 가격, 2인 이상 주문입니다.</strong> 룸값은 따로 없고, 룸에서 드신 음식·술·음료 합계로 최소 이용 금액을 채우시면 됩니다.</p>
       <div class="links rv">
-        <a href="#book" class="tmp" data-copy="N25">날짜·인원 고르기 →</a>
-        <a href="tel:07042778880"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span class="tmp" data-copy="N26">어느 코스가 맞을지 전화로 물어보기</span></a>
+        <a href="#book" data-copy="N25">날짜 고르기 →</a>
+        <a href="tel:07042778880"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span data-copy="N26">코스 고르기 어렵다면 전화 상담</span></a>
       </div>
       <p class="assure rv"><span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>이 페이지에서는 결제 없음</span><span><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg>예약금 3만 원, 계산 때 차감</span><span><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>이용 시간 2시간 30분</span></p>
 
@@ -620,11 +621,11 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
         </table>
       </div></details>
 
-      <div class="step-hd rv"><p class="k tmp" data-copy="N49">1단계</p><h3 class="tmp" data-copy="N27">연락 방법 고르기</h3><p class="desc tmp" data-copy="N28">편한 길 하나만 고르시면 됩니다.</p></div>
+      <div class="step-hd rv"><h3 data-copy="N27">연락 방법 고르기</h3><p class="desc" data-copy="N28">날짜가 정해졌다면 네이버 예약으로.</p></div>
       <div class="ways">
-        <a class="way rv" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><svg class="e" aria-hidden="true"><use href="#i-cal"/></svg><h4 class="tmp" data-copy="N29">네이버 예약</h4><p class="tmp" data-copy="N30">날짜·시간을 직접 고르기</p></a>
-        <a class="way rv" href="tel:07042778880"><svg class="e" aria-hidden="true"><use href="#i-phone"/></svg><h4 class="tmp" data-copy="N31">전화 상담</h4><p>070-4277-8880</p></a>
-        <a class="way rv" href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener"><svg class="e" aria-hidden="true"><use href="#i-chat"/></svg><h4 data-copy="C04">톡톡으로 물어보기</h4><p class="tmp" data-copy="N32">예약 전에 먼저 묻기</p></a>
+        <a class="way rv" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><svg class="e" aria-hidden="true"><use href="#i-cal"/></svg><h4 data-copy="N29">네이버 예약</h4><p data-copy="N30">날짜와 시간 직접 고르기</p></a>
+        <a class="way rv" href="tel:07042778880"><svg class="e" aria-hidden="true"><use href="#i-phone"/></svg><h4 data-copy="N31">전화로 상담</h4><p>070-4277-8880</p></a>
+        <a class="way rv" href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener"><svg class="e" aria-hidden="true"><use href="#i-chat"/></svg><h4 data-copy="C04">톡톡으로 물어보기</h4><p data-copy="N32">통화 없이 글로 문의</p></a>
       </div>
       <p class="trustline rv">네이버 별점 <strong>4.82</strong> · 리뷰 <strong>2,063</strong> <span style="color:var(--sub);font-size:13.5px">(12월 10일 23:46 기준)</span></p>
     </div>
@@ -633,16 +634,16 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
   <!-- ⑪ 자주 묻는 질문 -->
   <section class="sec faq" id="faq">
     <div class="wrap narrow">
-      <h2 class="h2 center rv tmp" data-copy="N33">궁금한 점, 미리 답해 드려요</h2>
+      <h2 class="h2 center rv" data-copy="N33">자주 묻는 질문</h2>
       <div class="list">
-        <details class="fold rv"><summary class="tmp" data-copy="N34">룸은 몇 명까지 앉을 수 있나요?</summary><div class="body">작은 룸은 최대 7명, 큰 룸은 최대 12명(10명까지 추천)입니다.</div></details>
-        <details class="fold rv"><summary class="tmp" data-copy="N35">룸값이 따로 있나요?</summary><div class="body">룸값은 따로 없고, 룸에서 드신 음식·술·음료 합계로 최소 이용 금액을 채우시면 됩니다. 작은 룸 월~금 15만 원 / 토·일 20만 원, 큰 룸 월~금 20만 원 / 토·일 25만 원입니다.</div></details>
-        <details class="fold rv"><summary class="tmp" data-copy="N36">예약금이 있나요?</summary><div class="body">예약금 3만 원이 있고, 계산 때 차감됩니다. 이 페이지에서는 결제하지 않습니다.</div></details>
-        <details class="fold rv"><summary class="tmp" data-copy="N37">쉬는 날과 영업시간은요?</summary><div class="body">
+        <details class="fold rv"><summary data-copy="N34">룸은 몇 명까지 앉을 수 있나요?</summary><div class="body">작은 룸은 최대 7명, 큰 룸은 최대 12명(10명까지 추천)입니다.</div></details>
+        <details class="fold rv"><summary data-copy="N35">룸값이 따로 있나요?</summary><div class="body">룸값은 따로 없고, 룸에서 드신 음식·술·음료 합계로 최소 이용 금액을 채우시면 됩니다. 작은 룸 월~금 15만 원 / 토·일 20만 원, 큰 룸 월~금 20만 원 / 토·일 25만 원입니다.</div></details>
+        <details class="fold rv"><summary data-copy="N36">예약금은 얼마인가요?</summary><div class="body">예약금 3만 원이 있고, 계산 때 차감됩니다. 이 페이지에서는 결제하지 않습니다.</div></details>
+        <details class="fold rv"><summary data-copy="N37">쉬는 날과 영업시간은요?</summary><div class="body">
           <table><tr><td>월 · 화 · 목 · 금</td><td>11:00 – 21:00</td></tr><tr><td>브레이크타임 (월·화·목·금)</td><td>15:00 – 17:00</td></tr><tr><td>토 · 일</td><td>10:30 – 21:00</td></tr><tr><td>주문 마감</td><td>20:20</td></tr><tr><td>정기 휴무</td><td>매주 수요일</td></tr></table></div></details>
-        <details class="fold rv"><summary class="tmp" data-copy="N38">어떻게 찾아가나요?</summary><div class="body">경의중앙선 · 서해선 풍산역 1번 출구에서 걸어서 약 7분, 헬렌스타인과 같은 건물 1층입니다. 경기 고양시 일산동구 경의로 461 1층 (지번 정발산동 1271-7). <a href="https://naver.me/GoD7iiZo" target="_blank" rel="noopener" style="text-decoration:underline">네이버 지도</a></div></details>
-        <details class="fold rv"><summary class="tmp" data-copy="N39">아이와 함께 가도 되나요?</summary><div class="body">유아의자를 준비해 두었습니다.</div></details>
-        <details class="fold rv"><summary class="tmp" data-copy="N40">어떤 결제를 쓸 수 있나요?</summary><div class="body">지역화폐(카드형)와 네이버페이로 결제하실 수 있습니다.</div></details>
+        <details class="fold rv"><summary data-copy="N38">어떻게 찾아가나요?</summary><div class="body">경의중앙선 · 서해선 풍산역 1번 출구에서 걸어서 약 7분, 헬렌스타인과 같은 건물 1층입니다. 경기 고양시 일산동구 경의로 461 1층 (지번 정발산동 1271-7). <a href="https://naver.me/GoD7iiZo" target="_blank" rel="noopener" style="text-decoration:underline">네이버 지도</a></div></details>
+        <details class="fold rv"><summary data-copy="N39">유아의자가 있나요?</summary><div class="body">유아의자를 준비해 두었습니다.</div></details>
+        <details class="fold rv"><summary data-copy="N40">어떤 결제가 되나요?</summary><div class="body">지역화폐(카드형)와 네이버페이로 결제하실 수 있습니다.</div></details>
       </div>
     </div>
   </section>
@@ -655,8 +656,8 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
       <p class="lead2" data-copy="C15">자리나 메뉴가 궁금하면 전화 주세요</p>
       <p>070-4277-8880 · 매주 수요일 휴무</p>
       <div class="cta">
-        <a class="pill white" href="tel:07042778880"><span class="tmp" data-copy="N41">전화 상담</span></a>
-        <a class="pill line" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span class="tmp" data-copy="N42">네이버 예약</span></a>
+        <a class="pill white" href="tel:07042778880"><span data-copy="N41">전화 상담</span></a>
+        <a class="pill line" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span data-copy="N42">네이버 예약</span></a>
       </div>
     </div>
   </section>
@@ -680,10 +681,10 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
 <!-- 아래 고정 바: 전화 · 톡톡 · 네이버 예약 + 둥근 상담 버튼(네이버 톡톡으로 연결, AI 기능 없음) -->
 <nav class="mbar" aria-label="빠른 연락">
   <div class="in">
-    <a class="pill dark" href="tel:07042778880"><span class="tmp" data-copy="N43">전화상담</span></a>
-    <a class="pill line-dark" href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener"><span class="tmp" data-copy="N44">톡톡문의</span></a>
-    <a class="pill line-dark" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span class="tmp" data-copy="N45">바로예약</span></a>
-    <a class="chat" href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener" aria-label="네이버 톡톡으로 채팅 상담"><span class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></span><span class="lb tmp" data-copy="N46">채팅 상담</span></a>
+    <a class="pill dark" href="tel:07042778880"><span data-copy="N43">전화 상담</span></a>
+    <a class="pill line-dark" href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener"><span data-copy="N44">톡톡 문의</span></a>
+    <a class="pill line-dark" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span data-copy="N45">예약하기</span></a>
+    <a class="chat" href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener" aria-label="네이버 톡톡으로 메시지 보내기"><span class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></span><span class="lb" data-copy="N46">메시지</span></a>
   </div>
 </nav>
 <div class="toast" id="toast" role="status"></div>
@@ -711,7 +712,7 @@ const HERO_VIDEO={p:{mp4:'video/hero_room_p.mp4',webm:'video/hero_room_p.webm',p
   }
   function play(){const pr=v.play(); if(pr&&pr.catch)pr.catch(()=>{})}
   v.addEventListener('playing',()=>v.classList.add('on'));
-  // 첫 화면 문 영상(있을 때만): 문 사진을 첫 장면으로 두고 바로 재생
+  // 첫 화면 문 영상(있을 때만): 문 사진을 첫 장면으로 두고 곧장 재생
   const dv=document.getElementById('doorVideo');let dcur='';
   function door(){const k=mq.matches?'p':'l',d=DOOR_VIDEO[k];if(!d||(!d.mp4&&!d.webm)||dcur===k)return;dcur=k;
     dv.classList.remove('on');dv.innerHTML='';dv.poster=d.poster||'';
