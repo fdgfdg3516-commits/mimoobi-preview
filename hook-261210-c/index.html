@@ -108,7 +108,7 @@ button,select,input{font:inherit;color:inherit}
 .hero .cta{display:grid;gap:10px;max-width:520px}
 @media (min-width:768px){
   .hero .cta{grid-template-columns:auto auto;justify-content:start}
-  .trust{grid-template-columns:repeat(4,auto)}
+  .trust{grid-template-columns:repeat(5,auto)}
   .logo b{font-size:21px}
 }
 
@@ -136,9 +136,11 @@ main{position:relative;z-index:2;background:#fff}
 .center{text-align:center}
 .desc{color:var(--sub);margin-top:10px;font-size:16px}
 .dark .desc,.night .desc{color:var(--on-dark)}
-.curve{height:56px;position:relative;overflow:hidden}
-.curve::before{content:"";position:absolute;left:-10%;right:-10%;top:0;height:112px;border-radius:0 0 50% 50%/0 0 100% 100%;background:var(--from)}
-.curve.up::before{top:auto;bottom:0;border-radius:50% 50% 0 0/100% 100% 0 0;background:var(--to)}
+.curve{height:44px;position:relative;overflow:hidden;margin-top:-1px}
+.curve::before{content:"";position:absolute;left:-15%;right:-15%;top:-44px;height:88px;border-radius:50%;background:var(--from)}
+.curve.up{margin-top:0;margin-bottom:-1px}
+.curve.up::before{top:auto;bottom:-44px;background:var(--to)}
+@media (min-width:768px){.curve{height:56px}.curve::before{top:-56px;height:112px}.curve.up::before{bottom:-56px}}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 
@@ -165,7 +167,7 @@ main{position:relative;z-index:2;background:#fff}
 @media (min-width:768px){.need .grid{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{aspect-ratio:4/5}}
 
 /* ③ 걱정 */
-.worry-hd{min-height:72vh;display:flex;align-items:center;padding-top:64px;padding-bottom:64px}
+.worry-hd{min-height:58vh;display:flex;align-items:center;padding-top:64px;padding-bottom:64px}
 .cares{display:grid;gap:12px;margin-top:28px}
 .care{background:var(--cream);border-radius:var(--r-card);padding:20px 20px 22px}
 .care .no{font-size:13px;color:var(--brown);font-weight:600;letter-spacing:.06em}
@@ -224,7 +226,8 @@ a[aria-disabled="true"]{opacity:.45;pointer-events:none}
 .proof .src{font-size:13.5px;color:var(--on-dark2);margin-top:22px}
 .proof .more{margin-top:18px}
 @media (min-width:768px){.proof .stats{grid-template-columns:repeat(3,1fr)}}
-.marquee{overflow:hidden;white-space:nowrap;margin-top:56px;padding:6px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.proof{padding-bottom:28px}
+.marquee{overflow:hidden;white-space:nowrap;margin-top:48px;padding:6px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marquee .track{display:inline-flex;animation:mq 38s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
 .marquee span{font-size:clamp(20px,5.6vw,30px);font-weight:300;color:rgba(255,255,255,.62);padding:0 18px}
@@ -247,7 +250,7 @@ a[aria-disabled="true"]{opacity:.45;pointer-events:none}
 .look .cap{font-size:15px;color:var(--sub);margin-top:16px}
 
 /* ⑧ 정성 줄 (어두운) */
-.lines{padding:120px 0}
+.lines{padding:104px 0 96px}
 .lines .fill{margin:0 0 70px}
 .lines .fill:last-child{margin-bottom:0}
 
@@ -395,8 +398,9 @@ footer .info{margin-top:24px;font-size:13.5px;color:var(--sub2);line-height:1.8}
       <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span class="tmp" data-copy="N06">네이버 리뷰 2,063</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-dish"/></svg><span class="tmp" data-copy="N07">“음식이 맛있어요” 1,841</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><span class="tmp" data-copy="N08">룸 2개 · 7명 · 12명</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg><span class="tmp" data-copy="N50">셰프 경력 20년</span></li>
     </ul>
-    <p class="trust-src tmp" data-copy="N09">2026년 12월 10일 23:46 네이버 플레이스 화면 기준</p>
+    <p class="trust-src tmp" data-copy="N09">네이버 숫자는 2026년 12월 10일 23:46 화면 기준</p>
     <div class="cta">
       <a class="pill white" href="tel:07042778880"><svg class="ico" viewBox="0 0 24 24" fill="#c2185b" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="tmp" data-copy="N10">전화로 바로 상담 070-4277-8880</span></a>
       <a class="pill line" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><span class="tmp" data-copy="N11">네이버로 바로 예약하기 →</span></a>
