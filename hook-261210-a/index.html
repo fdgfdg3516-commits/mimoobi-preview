@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<!-- 12/10 후킹형 미리보기. 겉모습 = 11/25 초안 CSS 그대로(아래 style 앞부분 바이트 동일) + 예약 고르기 부품만 추가 -->
+<title>미무비중식 | 견줄 수 없는 맛, 美無比</title>
+<meta name="description" content="일산 풍산역 중식당 미무비중식. 경기 고양시 일산동구 경의로 461 1층, 풍산역에서 걸어서 약 7분. 작은 룸 최대 7명, 큰 룸 최대 12명. 전화 070-4277-8880.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="미무비중식 | 견줄 수 없는 맛, 美無比">
+<meta property="og:description" content="주문 받고 웍에 바로 볶는 일산 중식당. 경의로 461 1층, 풍산역에서 걸어서 약 7분.">
+<meta property="og:image" content="https://fdgfdg3516-commits.github.io/mimoobi/images/og-tangsuyuk.jpg">
+<meta property="og:url" content="https://fdgfdg3516-commits.github.io/mimoobi/">
+<link rel="canonical" href="https://fdgfdg3516-commits.github.io/mimoobi/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@500;700;900&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* 담당: 20 마케팅 / 초안 2026-11-25 · 영업시간은 블로그 후기 기준(대표님 확인 필요) · 사업자등록번호 미기재 */
+:root{
+  --bg:#ffffff; --bg2:#f6f3ee; --ink:#141210; --sub:#6d665e; --line:#e6e0d7;
+  --red:#a3221b; --red-ink:#ffffff; --brown:#3b2f27; --card:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#121110;--bg2:#1b1916;--ink:#f1ede7;--sub:#a59d92;--line:#302c27;--red:#d2463b;--red-ink:#fff;--brown:#e8dccf;--card:#1b1916}
+}
+:root[data-theme="dark"]{--bg:#121110;--bg2:#1b1916;--ink:#f1ede7;--sub:#a59d92;--line:#302c27;--red:#d2463b;--red-ink:#fff;--brown:#e8dccf;--card:#1b1916}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+@media (max-width:640px){.wrap{padding:0 16px}}
+
+/* 헤더 */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Noto Serif KR",serif;font-weight:900;font-size:22px;letter-spacing:-.02em}
+.logo svg{width:30px;height:30px;color:var(--ink)}
+.logo small{font-family:"Noto Sans KR";font-weight:500;font-size:11px;color:var(--sub);letter-spacing:.08em;display:block;line-height:1;margin-top:3px}
+nav ul{display:flex;gap:34px;list-style:none;font-size:15px;font-weight:500}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--red);transition:width .25s}
+nav a:hover::after{width:100%}
+.hd-cta{display:flex;align-items:center;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;border:1.5px solid var(--ink);transition:background .2s,color .2s,transform .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);border-color:var(--red);color:var(--red-ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.menu-btn{display:none;background:none;border:0;font:700 14px "Noto Sans KR";letter-spacing:.12em;color:var(--ink);cursor:pointer;padding:10px 0}
+@media (max-width:960px){nav,.hd-cta .btn{display:none}.menu-btn{display:block}}
+.drawer{position:fixed;inset:68px 0 0 0;background:var(--bg);z-index:49;padding:28px 16px;transform:translateY(-8px);opacity:0;pointer-events:none;transition:.25s}
+.drawer.open{opacity:1;transform:none;pointer-events:auto}
+.drawer a{display:block;font-family:"Noto Serif KR";font-size:30px;font-weight:700;padding:12px 0;border-bottom:1px solid var(--line)}
+.drawer .btn{margin-top:24px;width:100%}
+
+/* 히어로 */
+.hero{padding:96px 0 72px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.22em;color:var(--red);text-transform:uppercase}
+.hero h1{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(34px,10.4vw,160px);line-height:.92;letter-spacing:-.03em;margin:22px 0 30px;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero-row{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end}
+.hero .ko{font-family:"Noto Serif KR",serif;font-size:clamp(22px,3vw,32px);font-weight:700;line-height:1.45}
+.hero .ko span{color:var(--sub);font-weight:500;font-size:.7em;display:block;margin-top:8px;font-family:"Noto Sans KR"}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:64px;border-top:1px solid var(--line)}
+.stats div{padding:22px 0 0}
+.stats b{display:block;font-family:"Playfair Display",serif;font-size:clamp(30px,4vw,46px);line-height:1.1}
+.stats small{color:var(--sub);font-size:14px}
+@media (max-width:760px){.hero{padding:56px 0 48px}.hero-row{grid-template-columns:1fr;gap:28px}.hero-btns{justify-content:flex-start}.stats{margin-top:40px}.stats b{font-size:28px}}
+
+/* 이벤트 띠 */
+.notice{background:var(--brown);color:var(--bg)}
+.notice .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.notice b{color:#f3c27a}
+.notice a{font-size:14px;text-decoration:underline;text-underline-offset:3px}
+
+/* 섹션 공통 */
+section.sec{padding:110px 0;border-bottom:1px solid var(--line)}
+.sec-hd{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px;flex-wrap:wrap}
+.sec-hd h2{font-family:"Noto Serif KR",serif;font-size:clamp(34px,5vw,58px);font-weight:900;line-height:1.15;letter-spacing:-.02em;margin-top:10px}
+.sec-hd p{color:var(--sub);max-width:420px}
+@media (max-width:640px){section.sec{padding:72px 0}.sec-hd{margin-bottom:32px}}
+
+/* 소개 카드 4열 */
+.about{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.about article{padding:28px 24px 34px 0;border-right:1px solid var(--line)}
+.about article+article{padding-left:24px}
+.about article:last-child{border-right:0}
+.about .no{font-family:"Playfair Display";font-size:15px;color:var(--red);font-weight:800}
+.about h3{font-size:22px;margin:14px 0 10px;font-weight:700;letter-spacing:-.01em}
+.about p{color:var(--sub);font-size:15.5px}
+@media (max-width:960px){.about{grid-template-columns:1fr 1fr}.about article:nth-child(2){border-right:0}.about article:nth-child(3){padding-left:0;border-top:1px solid var(--line)}.about article:nth-child(4){border-top:1px solid var(--line)}}
+@media (max-width:560px){.about{grid-template-columns:1fr}.about article,.about article+article{padding:24px 0;border-right:0;border-top:1px solid var(--line)}}
+
+/* 대표 메뉴 */
+.sig{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.dish{background:var(--card);cursor:default}
+.dish .ph{aspect-ratio:1/1;overflow:hidden;border-radius:6px;background:var(--bg2)}
+.dish img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.dish:hover img{transform:scale(1.05)}
+.dish .meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px}
+.dish h3{font-size:21px;font-weight:700}
+.dish .price{font-weight:700;color:var(--red);white-space:nowrap}
+.dish p{color:var(--sub);font-size:15px;margin-top:4px}
+@media (max-width:900px){.sig{grid-template-columns:1fr 1fr;gap:20px}}
+@media (max-width:520px){.sig{grid-template-columns:1fr}}
+
+/* 전체 메뉴 */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tabs button{font:600 15px "Noto Sans KR";padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mlist{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.mlist[hidden]{display:none}
+.mi{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.mi h4{font-size:18px;font-weight:700}
+.mi p{font-size:14.5px;color:var(--sub);margin-top:2px}
+.mi .p{font-weight:700;white-space:nowrap}
+@media (max-width:760px){.mlist{grid-template-columns:1fr}}
+
+/* 점심 한상 */
+.lunch{background:var(--bg2)}
+.sets{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.set{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:32px 28px}
+.set .tag{font-family:"Playfair Display";font-weight:800;font-size:44px;line-height:1;color:var(--red)}
+.set h3{font-size:22px;margin:14px 0 4px}
+.set .won{font-size:26px;font-weight:900}
+.set .won small{font-size:14px;color:var(--sub);font-weight:500}
+.set ul{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
+.set li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.lunch-note{margin-top:22px;color:var(--sub);font-size:15px}
+@media (max-width:860px){.sets{grid-template-columns:1fr}}
+
+/* 공간 */
+.space{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.space h3{font-size:15px;letter-spacing:.14em;color:var(--sub);font-weight:700;margin-bottom:14px}
+.big-room{font-family:"Noto Serif KR";font-size:clamp(28px,3.6vw,40px);font-weight:900;line-height:1.3}
+.big-room em{font-style:normal;color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:15px}
+@media (max-width:860px){.space{grid-template-columns:1fr;gap:36px}}
+
+/* 오시는 길 */
+.visit{display:grid;grid-template-columns:1.1fr 1fr;gap:56px}
+.visit dl{display:grid;grid-template-columns:110px 1fr;row-gap:18px;column-gap:16px}
+.visit dt{font-weight:700}
+.visit dd{color:var(--sub)}
+.visit dd strong{color:var(--ink);font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.off td{color:var(--red)}
+.visit .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+@media (max-width:860px){.visit{grid-template-columns:1fr;gap:40px}.visit dl{grid-template-columns:84px 1fr}}
+
+/* 예약 CTA */
+.cta{padding:120px 0;text-align:center}
+.cta h2{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(44px,9vw,120px);line-height:.95;text-transform:uppercase;letter-spacing:-.03em}
+.cta p{font-family:"Noto Serif KR";font-size:clamp(18px,2.4vw,24px);margin:22px 0 34px}
+.cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* 푸터 */
+footer{background:var(--ink);color:var(--bg);padding:64px 0 40px;font-size:14.5px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{font-size:13px;letter-spacing:.16em;opacity:.6;margin-bottom:14px;font-weight:700}
+footer p,footer li{opacity:.85;list-style:none;line-height:1.9}
+footer .copy{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);opacity:.55;font-size:13px}
+footer .logo svg{color:var(--bg)}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr}}
+
+/* 스크롤 등장 */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ===== 사장님 수정 도구 (내 컴퓨터에서 파일로 열 때만 보임) ===== */
+#ed-bar{position:fixed;right:16px;bottom:16px;z-index:999;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100vw - 32px);font-family:"Noto Sans KR",sans-serif}
+#ed-bar button{height:52px;padding:0 22px;border-radius:999px;border:0;font:700 16px "Noto Sans KR",sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#ed-bar .go{background:#a3221b;color:#fff}
+#ed-bar .save{background:#1f7a3a;color:#fff}
+#ed-bar .quit{background:#fff;color:#141210;border:1.5px solid #141210}
+#ed-tip{position:fixed;left:16px;right:16px;top:80px;z-index:998;max-width:560px;margin:0 auto;background:#141210;color:#fff;border-radius:12px;padding:14px 18px;font:500 15px/1.6 "Noto Sans KR",sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+#ed-tip b{color:#f3c27a}
+body.editing [contenteditable="true"]{outline:2px dashed transparent;outline-offset:3px;border-radius:3px;cursor:text;transition:outline-color .15s}
+body.editing [contenteditable="true"]:hover{outline-color:#e2665a}
+body.editing [contenteditable="true"]:focus{outline:2px solid #a3221b;background:rgba(163,34,27,.06)}
+body.editing img{cursor:pointer}
+body.editing .ph,body.editing .mi,body.editing .set li,body.editing .chips span,body.editing .dish{position:relative}
+.ed-x{position:absolute;top:-10px;right:-10px;width:28px;height:28px;border-radius:50%;border:0;background:#141210;color:#fff;font:700 15px/28px sans-serif;cursor:pointer;z-index:5;padding:0}
+.chips .ed-x{top:-12px;right:-12px;width:22px;height:22px;font-size:12px;line-height:22px}
+.ed-add{display:block;width:100%;margin:14px 0 0;padding:12px;border:2px dashed #a3221b;border-radius:10px;background:transparent;color:#a3221b;font:700 15px "Noto Sans KR",sans-serif;cursor:pointer;grid-column:1/-1}
+.ed-img{position:absolute;left:10px;bottom:10px;z-index:5;background:rgba(20,18,16,.85);color:#fff;border-radius:999px;padding:6px 12px;font:600 13px "Noto Sans KR",sans-serif;pointer-events:none}
+
+/* ===== 12/10 후킹형 흐름용 추가 (색·글꼴·버튼은 위 11/25 값 그대로 씀) ===== */
+body.show-tmp .tmp{outline:1px dashed color-mix(in srgb,var(--red) 45%,transparent);outline-offset:3px}
+.hero-btns .btn,.cta .btn{min-height:48px}
+/* 증거 */
+.proof{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:start}
+.proof .big{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(56px,9vw,104px);line-height:1;letter-spacing:-.02em}
+.proof .big small{font-family:"Noto Sans KR";font-size:18px;font-weight:700;margin-left:6px;letter-spacing:0}
+.proof .src{color:var(--sub);font-size:14px;margin-top:12px}
+.bars{list-style:none;border-top:2px solid var(--ink)}
+.bars li{padding:14px 0;border-bottom:1px solid var(--line)}
+.bars .row{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.bars .row b{font-variant-numeric:tabular-nums}
+.bars .bar{height:6px;background:var(--bg2);border-radius:999px;margin-top:8px;overflow:hidden}
+.bars .bar i{display:block;height:100%;background:var(--red);border-radius:999px}
+.proof .btns{margin-top:22px}
+@media (max-width:860px){.proof{grid-template-columns:1fr;gap:32px}}
+/* 눈으로 먼저 */
+.look{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.look figure{margin:0}
+.look .ph{aspect-ratio:4/5;overflow:hidden;border-radius:6px;background:var(--bg2)}
+.look .wide{grid-column:span 2}
+.look .wide .ph{aspect-ratio:8/5}
+.look img{width:100%;height:100%;object-fit:cover}
+.look figcaption{font-size:14.5px;color:var(--sub);margin-top:8px}
+@media (max-width:760px){.look{grid-template-columns:1fr 1fr;gap:12px}.look .wide{grid-column:span 2}.look .wide .ph{aspect-ratio:4/3}}
+/* 가격 */
+.price-grp{margin-top:64px}
+.price-grp:first-of-type{margin-top:0}
+.price-grp>h3{font-family:"Noto Serif KR",serif;font-size:clamp(24px,3vw,32px);font-weight:900;margin-bottom:6px}
+.price-grp>p.lead{color:var(--sub);margin-bottom:24px}
+.set .won small{white-space:nowrap}
+.set .tag.han{font-family:"Noto Serif KR",serif;font-weight:900}
+/* 예약 고르기 */
+.book{background:var(--bg2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px 24px}
+.step .no{font-family:"Playfair Display";font-size:15px;color:var(--red);font-weight:800}
+.step h3{font-size:20px;margin:8px 0 16px}
+.pick{display:grid;gap:10px}
+.pick label{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:10px 18px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-weight:700;transition:border-color .2s,background .2s}
+.pick label small{font-weight:500;color:var(--sub);font-size:14px}
+.pick input{position:absolute;opacity:0;pointer-events:none}
+.pick input:checked+label{border-color:var(--ink);background:color-mix(in srgb,var(--ink) 5%,var(--card))}
+.pick input:focus-visible+label{outline:2px solid var(--red);outline-offset:2px}
+.date-in{width:100%;min-height:56px;padding:0 16px;border:1.5px solid var(--line);border-radius:12px;font:600 17px "Noto Sans KR",sans-serif;background:var(--card);color:var(--ink)}
+.date-in:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-color:var(--ink)}
+.hint{font-size:14.5px;color:var(--sub);margin-top:10px;min-height:1.6em}
+.hint.warn{color:var(--red);font-weight:700}
+.stepper{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1.5px solid var(--line);border-radius:12px;padding:6px}
+.stepper button{width:48px;height:48px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:700 22px/1 "Noto Sans KR";cursor:pointer}
+.stepper button:disabled{opacity:.35;cursor:not-allowed}
+.stepper output{font-size:26px;font-weight:900;font-variant-numeric:tabular-nums}
+.summary{margin-top:28px;background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:24px}
+.summary .sum{font-family:"Noto Serif KR",serif;font-size:clamp(20px,2.6vw,26px);font-weight:900;line-height:1.4}
+.summary .money{color:var(--sub);margin-top:6px}
+.summary .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.summary .note{font-size:14.5px;color:var(--sub);margin-top:12px}
+.summary .btn[aria-disabled="true"]{opacity:.4;pointer-events:none}
+@media (max-width:900px){.steps{grid-template-columns:1fr;gap:16px}.summary .row .btn{flex:1 1 100%}}
+/* 휴대폰 아래 고정 버튼 */
+.mbar{display:none}
+@media (max-width:760px){
+  .mbar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .mbar .btn{flex:1;height:50px;padding:0 12px}
+  footer{padding-bottom:110px}
+}
+.mcol{font-size:15px;letter-spacing:.08em;color:var(--red);font-weight:700;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.mcol small{color:var(--sub);font-weight:500}
+@media (max-width:760px){.mlist>div+div{margin-top:40px}}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700}
+.skip:focus{top:12px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.btn,.stepper button,.pick label{touch-action:manipulation}
+.sec-hd h2,.hero .ko{text-wrap:balance}
+@media (max-width:760px){html{scroll-padding-bottom:90px}}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:999px;font-size:15px;font-weight:600;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<a class="skip" href="#book">예약 고르기로 바로 가기</a>
+<!-- 12/10 미리보기. 문구 중 class="tmp" 는 임시 문구(스토리작가 검수 대기). data-copy 번호 = 미무비홈_새문구_261210.md 표의 번호. 주소 끝에 ?copy 를 붙이면 임시 문구에 점선이 보임 -->
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="미무비중식 처음으로">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="4" r="1.6" fill="currentColor" stroke="none"/><path d="M3 13c5 0 9-3 13-7 4 4 8 7 13 7"/><path d="M7 13v3h18v-3"/><path d="M5 19h22"/><path d="M9 19v8M23 19v8M13 23h6"/></svg>
+      <span>미무비중식<small>美無比 · 일산 밤리단길</small></span>
+    </a>
+    <nav aria-label="주 메뉴"><ul>
+      <li><a href="#proof">후기</a></li>
+      <li><a href="#look">사진</a></li>
+      <li><a href="#value">주방</a></li>
+      <li><a href="#price">가격</a></li>
+      <li><a href="#book">예약</a></li>
+      <li><a href="#visit">오시는 길</a></li>
+    </ul></nav>
+    <div class="hd-cta">
+      <a class="btn red" href="#book">예약 자리 보기</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="drawer">MENU</button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer">
+  <a href="#proof">후기</a><a href="#look">사진</a><a href="#value">주방</a><a href="#price">가격</a><a href="#book">예약</a><a href="#visit">오시는 길</a>
+  <a class="btn red" href="#book">예약 자리 보기</a>
+</div>
+
+<main id="top">
+  <!-- ① 첫 문장: 손님 걱정 + 연락 남기기 -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Chinese Cuisine · Ilsan</p>
+      <h1>Incomparable<br><em>Taste</em></h1>
+      <div class="hero-row">
+        <p class="ko"><b class="tmp" data-copy="C01" style="font-weight:inherit">가족 모임, 우리끼리 편히 앉을 방이 있을까요?</b>
+          <span class="tmp" data-copy="C02">작은 룸은 7명까지, 큰 룸은 12명까지 앉을 수 있어요.</span></p>
+        <div class="hero-btns">
+          <a class="btn red tmp" data-copy="C03" href="#book">룸 예약하기</a>
+          <a class="btn ghost tmp" data-copy="C04" href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener">톡톡으로 물어보기</a>
+        </div>
+      </div>
+      <div class="stats">
+        <div><b>7명</b><small>작은 룸 최대</small></div>
+        <div><b>12명</b><small>큰 룸 최대 (10명까지 추천)</small></div>
+        <div><b>7분</b><small>풍산역 1번 출구에서 걸어서 약</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ② 증거: 우리에게 있는 것만 (방송·현장 기록 없음 → 칸 뺌) -->
+  <section class="sec" id="proof">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Reviews</p><h2 class="tmp" data-copy="C05">후기에 많이 나온 말</h2></div>
+        <p class="tmp" data-copy="C06">네이버 ‘이런 점이 좋았어요’에서 많이 고른 순서예요.</p>
+      </div>
+      <div class="proof rv">
+        <div>
+          <p class="big">1,657<small>명</small></p>
+          <p style="font-weight:700;margin-top:6px">네이버 ‘이런 점이 좋았어요’에 참여한 손님</p>
+          <p class="src">2026년 12월 10일 23:15, 네이버 플레이스 방문자 리뷰 화면 기준</p>
+          <div class="btns"><a class="btn ghost" href="https://m.place.naver.com/restaurant/1145448705/review/visitor" target="_blank" rel="noopener">네이버에서 후기 전체 보기</a></div>
+        </div>
+        <ul class="bars" aria-label="네이버 방문자 리뷰에서 고른 키워드">
+          <li><div class="row"><span>“음식이 맛있어요”</span><b>1,841</b></div><div class="bar"><i style="width:100%"></i></div></li>
+          <li><div class="row"><span>“인테리어가 멋져요”</span><b>1,345</b></div><div class="bar"><i style="width:73%"></i></div></li>
+          <li><div class="row"><span>“재료가 신선해요”</span><b>1,078</b></div><div class="bar"><i style="width:59%"></i></div></li>
+          <li><div class="row"><span>“친절해요”</span><b>774</b></div><div class="bar"><i style="width:42%"></i></div></li>
+          <li><div class="row"><span>“매장이 넓어요”</span><b>741</b></div><div class="bar"><i style="width:40%"></i></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ 눈으로 먼저: 실제 미무비 사진 -->
+  <section class="sec" id="look">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Look</p><h2 class="tmp" data-copy="C07">룸과 음식, 미리 보기</h2></div>
+        <p class="tmp" data-copy="C08">룸도 음식도 모두 미무비에서 찍은 사진이에요.</p>
+      </div>
+      <div class="look rv">
+        <figure class="wide"><div class="ph"><img width="720" height="900" src="images/room-large-720.jpg" alt="큰 룸, 긴 테이블에 의자 열두 개" loading="lazy"></div><figcaption>큰 룸 · 최대 12명</figcaption></figure>
+        <figure><div class="ph"><img width="720" height="900" src="images/room-small-720.jpg" alt="작은 룸, 둥근 끝 테이블" loading="lazy"></div><figcaption>작은 룸 · 최대 7명</figcaption></figure>
+        <figure><div class="ph"><img width="720" height="900" src="images/kitchen-wok-720.jpg" alt="센 불이 오른 웍" loading="lazy"></div><figcaption>주방</figcaption></figure>
+        <figure><div class="ph"><img width="840" height="840" src="images/sig-jeongabok-840.jpg" alt="전가복" loading="lazy"></div><figcaption>전가복</figcaption></figure>
+        <figure><div class="ph"><img width="840" height="840" src="images/sig-tangsuyuk-840.jpg" alt="탕수육" loading="lazy"></div><figcaption>탕수육</figcaption></figure>
+        <figure><div class="ph"><img width="840" height="840" src="images/sig-palbochae-840.jpg" alt="팔보채" loading="lazy"></div><figcaption>팔보채</figcaption></figure>
+        <figure><div class="ph"><img width="720" height="480" src="images/exterior-720.jpg" alt="미무비중식 가게 앞 빨간 간판" loading="lazy"></div><figcaption>가게 앞</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ 가치: 우리가 집중하는 것 -->
+  <section class="sec" id="value">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">What we care</p><h2 class="tmp" data-copy="C09">저희가 지키는 것</h2></div>
+        <p>아름다울 미(美)는 맛을 뜻하기도 합니다. 美無比, 견줄 수 없는 맛을 내겠다는 이름입니다. 주방은 경력 20년 셰프가 맡고 있습니다.</p>
+      </div>
+      <p class="eyebrow rv" style="margin-bottom:14px">주방 · 룸 · 아이 · 결제</p>
+      <div class="about rv">
+        <article><span class="no">01</span><h3>주방</h3><p>손질도 육수도 주방에서 직접, 볶는 건 주문이 들어온 뒤에.</p></article>
+        <article><span class="no">02</span><h3>모임을 위한 룸</h3><p>작은 룸은 7명, 큰 룸은 12명까지 앉으실 수 있어요.</p></article>
+        <article><span class="no">03</span><h3>아이와 함께</h3><p>유아의자를 준비해 두었습니다.</p></article>
+        <article><span class="no">04</span><h3>편한 결제</h3><p>지역화폐(카드형)와 네이버페이로 결제하실 수 있습니다.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 가격부터 먼저 -->
+  <section class="sec" id="price">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Price</p><h2 class="tmp" data-copy="C10">가격부터 보여 드려요</h2></div>
+        <p class="tmp" data-copy="C11">룸부터 평일 점심 한상까지 차례로 적었어요.</p>
+      </div>
+
+      <div class="price-grp rv">
+        <h3>룸</h3>
+        <p class="lead">룸값은 따로 없고, 룸에서 드신 음식·술·음료 합계로 최소 이용 금액을 채우시면 됩니다.</p>
+        <div class="sets">
+          <article class="set"><span class="tag">7</span><h3>작은 룸</h3><p class="won">최대 7명</p>
+            <ul><li>최소 이용 금액 월~금 15만 원</li><li>최소 이용 금액 토·일 20만 원</li></ul></article>
+          <article class="set"><span class="tag">12</span><h3>큰 룸</h3><p class="won">최대 12명 <small>(10명까지 추천)</small></p>
+            <ul><li>최소 이용 금액 월~금 20만 원</li><li>최소 이용 금액 토·일 25만 원</li></ul></article>
+          <article class="set"><h3>예약 전에 알아 둘 것</h3><p class="won">예약금 3만 원 <small>(계산 때 차감)</small></p>
+            <ul><li>이용 시간 2시간 30분</li><li>시간이 겹치면 저희가 전화드려 맞춰 드려요.</li></ul></article>
+        </div>
+      </div>
+
+      <div class="price-grp rv">
+        <h3>디너 코스</h3>
+        <p class="lead">가게 이름 세 글자를 딴 저녁 코스입니다. 1인 가격, 2인 이상 주문입니다.</p>
+        <div class="sets">
+          <article class="set"><span class="tag han">美</span><p class="won" style="margin-top:14px">35,000원 <small>/ 1인</small></p>
+            <ul><li>삼품냉채 · 눈꽃게살스프 · 유산슬 · 칠리새우 · 탕수육 · 식사(짜장·짬뽕·볶음밥)</li></ul></article>
+          <article class="set"><span class="tag han">無</span><p class="won" style="margin-top:14px">55,000원 <small>/ 1인</small></p>
+            <ul><li>사품냉채 · 해물누룽지탕 · 전가복 · 어향동고 · 유린기 · 고추잡채 · 식사(짜장·짬뽕·볶음밥)</li></ul></article>
+          <article class="set"><span class="tag han">比</span><p class="won" style="margin-top:14px">85,000원 <small>/ 1인</small></p>
+            <ul><li>오품냉채 · 송이죽생스프 · 전가복 · 오룡해삼 · 간쇼대하(왕새우칠리) · 고추잡채 · 식사(짜장·짬뽕·볶음밥)</li></ul></article>
+        </div>
+      </div>
+
+      <div class="price-grp rv">
+        <h3>대표 메뉴 · 평일 점심 한상</h3>
+        <p class="lead">점심 한상은 오후 3시까지, 2인 이상 주문. 가격은 1인 기준입니다.</p>
+        <div class="mlist">
+          <div><h4 class="mcol">대표 메뉴</h4>
+            <div class="mi"><div><h4>탕수육 (소)</h4><p>국산 돼지 생등심</p></div><span class="p">20,000</span></div>
+            <div class="mi"><div><h4>유린기</h4><p>바싹 튀긴 닭고기에 새콤달콤한 소스</p></div><span class="p">38,000</span></div>
+            <div class="mi"><div><h4>팔보채 (중)</h4><p>해산물과 아삭한 채소</p></div><span class="p">58,000</span></div>
+            <div class="mi"><div><h4>전가복 (중)</h4><p>고급 해산물과 버섯</p></div><span class="p">83,000</span></div>
+            <div class="mi"><div><h4>간짜장 + 후라이</h4><p>위엔 계란프라이</p></div><span class="p">12,000</span></div>
+          </div>
+          <div><h4 class="mcol">평일 점심 한상 <small>(1인)</small></h4>
+            <div class="mi"><div><h4>A 한상</h4><p>탕수육 · 칠리새우 2P · 식사</p></div><span class="p">16,000</span></div>
+            <div class="mi"><div><h4>B 한상</h4><p>춘권 · 유산슬 · 탕수육 · 고추잡채 &amp; 꽃빵 · 식사</p></div><span class="p">21,000</span></div>
+            <div class="mi"><div><h4>C 한상</h4><p>춘권 · 어향동고 · 유린기 · 탕수육 · 식사</p></div><span class="p">33,000</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ 예약: 방식 → 날짜 → 인원 → 지금 쓰는 길 (결제 없음) -->
+  <section class="sec book" id="book">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Reservation</p><h2 class="tmp" data-copy="C12">자리·날짜·인원만</h2></div>
+        <p class="tmp" data-copy="C13">네이버 예약, 전화, 인스타 DM 중 편한 곳으로 연락하세요. 이 페이지에서는 결제하지 않아요.</p>
+      </div>
+      <form class="steps" id="bk" onsubmit="return false">
+        <fieldset class="step" style="min-width:0">
+          <legend class="sr" style="position:absolute;left:-9999px">자리 고르기</legend>
+          <span class="no">01</span><h3>어디에 앉으실까요</h3>
+          <div class="pick">
+            <input type="radio" name="kind" id="k-hall" value="hall" checked><label for="k-hall">홀 테이블 <small>일반 좌석</small></label>
+            <input type="radio" name="kind" id="k-small" value="small"><label for="k-small">작은 룸 <small>최대 7명</small></label>
+            <input type="radio" name="kind" id="k-big" value="big"><label for="k-big">큰 룸 <small>최대 12명</small></label>
+          </div>
+        </fieldset>
+        <div class="step">
+          <span class="no">02</span><h3><label for="bk-date">언제 오시나요</label></h3>
+          <input class="date-in" type="date" id="bk-date" name="date" autocomplete="off" aria-describedby="bk-date-hint">
+          <p class="hint" id="bk-date-hint" aria-live="polite">매주 수요일은 쉽니다.</p>
+        </div>
+        <div class="step">
+          <span class="no">03</span><h3 id="bk-ppl-l">몇 분이세요</h3>
+          <div class="stepper" role="group" aria-labelledby="bk-ppl-l">
+            <button type="button" id="bk-minus" aria-label="한 명 줄이기">−</button>
+            <output id="bk-ppl" aria-live="polite">4명</output>
+            <button type="button" id="bk-plus" aria-label="한 명 늘리기">+</button>
+          </div>
+          <p class="hint" id="bk-ppl-hint" aria-live="polite"></p>
+        </div>
+      </form>
+      <div class="summary rv" aria-live="polite">
+        <p class="sum" id="bk-sum">날짜를 골라 주세요</p>
+        <p class="money" id="bk-money"></p>
+        <div class="row">
+          <a class="btn red" id="go-naver" href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener">네이버 예약으로 이어가기</a>
+          <a class="btn ghost" id="go-tel" href="tel:07042778880">전화 070-4277-8880</a>
+          <a class="btn ghost" id="go-dm" href="https://ig.me/m/mi_moo_bi" target="_blank" rel="noopener">인스타 DM 보내기</a>
+        </div>
+        <p class="note tmp" data-copy="C14">누르면 고르신 내용이 복사돼요. DM이나 요청 사항 칸에 붙여 넣어 주세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visit">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <div><p class="eyebrow">Visit</p><h2>오시는 길</h2></div>
+        <p>풍산역 1번 출구에서 걸어서 약 7분, 헬렌스타인과 같은 건물 1층입니다.</p>
+      </div>
+      <div class="visit rv">
+        <dl>
+          <dt>주소</dt><dd><strong>경기 고양시 일산동구 경의로 461 1층</strong><br>(지번) 정발산동 1271-7</dd>
+          <dt>지하철</dt><dd>경의중앙선 · 서해선 <strong>풍산역 1번 출구</strong>에서 걸어서 약 7분</dd>
+          <dt>전화</dt><dd><a href="tel:07042778880"><strong>070-4277-8880</strong></a></dd>
+        </dl>
+        <div>
+          <table class="hours" aria-label="영업시간">
+            <tr><td>월 · 화 · 목 · 금</td><td>11:00 – 21:00</td></tr>
+            <tr><td>월 · 화 · 목 · 금 브레이크타임</td><td>15:00 – 17:00</td></tr>
+            <tr><td>토 · 일</td><td>10:30 – 21:00</td></tr>
+            <tr><td>주문 마감</td><td>20:20</td></tr>
+            <tr class="off"><td>정기 휴무</td><td>매주 수요일</td></tr>
+          </table>
+          <div class="btns">
+            <a class="btn ghost" href="https://naver.me/GoD7iiZo" target="_blank" rel="noopener">네이버 지도에서 보기</a>
+            <a class="btn ghost" href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener">톡톡 문의</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap rv">
+      <p class="eyebrow">Reservation</p>
+      <h2 style="margin-top:18px">See you<br>soon</h2>
+      <p class="tmp" data-copy="C15">자리나 메뉴가 궁금하면 전화 주세요</p>
+      <div class="row">
+        <a class="btn red" href="#book">예약 자리 보기</a>
+        <a class="btn ghost" href="tel:07042778880">전화로 예약하기</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="#top"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="4" r="1.6" fill="currentColor" stroke="none"/><path d="M3 13c5 0 9-3 13-7 4 4 8 7 13 7"/><path d="M7 13v3h18v-3"/><path d="M5 19h22"/><path d="M9 19v8M23 19v8M13 23h6"/></svg><span>미무비중식</span></a>
+        <p style="margin-top:14px">견줄 수 없는 맛, 美無比</p>
+      </div>
+      <div>
+        <h4>CONTACT</h4>
+        <ul><li>경기 고양시 일산동구 경의로 461 1층</li><li><a href="tel:07042778880">070-4277-8880</a></li><li><a href="http://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener">네이버 톡톡 문의</a></li><li><a href="https://www.instagram.com/mi_moo_bi/" target="_blank" rel="noopener">인스타그램 @mi_moo_bi</a></li></ul>
+      </div>
+      <div>
+        <h4>HOURS</h4>
+        <ul><li>월·화·목·금 11:00–21:00 (브레이크 15–17시)</li><li>토·일 10:30–21:00</li><li>주문 마감 20:20</li><li>매주 수요일 휴무</li></ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 미무비중식. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn red" href="#book">예약 자리 보기</a><a class="btn ghost" href="tel:07042778880">전화</a></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+// 모바일 메뉴
+const mb=document.querySelector('.menu-btn'),dr=document.getElementById('drawer');
+mb.addEventListener('click',()=>{const o=dr.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'CLOSE':'MENU'});
+dr.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{dr.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.textContent='MENU'}));
+// 스크롤 등장
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+if(/[?&]copy\b/.test(location.search))document.body.classList.add('show-tmp');
+
+// 예약 고르기 (결제 없음, 고른 내용만 넘겨 줌)
+(function(){
+  const BOOK='https://m.booking.naver.com/booking/6/bizes/1256629';
+  const KIND={hall:{name:"홀 테이블",max:30,link:BOOK},
+              small:{name:'작은 룸',max:7,link:BOOK+'/items/8199758',wk:15,we:20},
+              big:{name:'큰 룸',max:12,rec:10,link:BOOK+'/items/8188956',wk:20,we:25}};
+  const D=['일','월','화','수','목','금','토'];
+  const $=id=>document.getElementById(id);
+  const date=$('bk-date'),out=$('bk-ppl'),minus=$('bk-minus'),plus=$('bk-plus');
+  let n=4;
+  const pad=x=>String(x).padStart(2,'0');
+  const today=new Date(); date.min=today.getFullYear()+'-'+pad(today.getMonth()+1)+'-'+pad(today.getDate());
+  function kind(){return document.querySelector('input[name="kind"]:checked').value}
+  function pickedDate(){if(!date.value)return null;const [y,m,d]=date.value.split('-').map(Number);return new Date(y,m-1,d)}
+  let text='';
+  function render(){
+    const k=KIND[kind()]; if(n>k.max)n=k.max; if(n<1)n=1;
+    out.textContent=n+'명'; minus.disabled=n<=1; plus.disabled=n>=k.max;
+    $('bk-ppl-hint').textContent=k.rec?('최대 '+k.max+'명, '+k.rec+'명까지 추천'):(kind()==='small'?'최대 '+k.max+'명':'');
+    const dt=pickedDate(), hint=$('bk-date-hint'), nav=$('go-naver');
+    nav.href=k.link+(k.link.includes('?')?'&':'?')+'area=mimoobi_home_preview';
+    let wed=false;
+    if(dt){wed=dt.getDay()===3; hint.textContent=wed?'수요일은 쉬는 날이에요. 다른 날을 골라 주세요.':(dt.getMonth()+1)+'월 '+dt.getDate()+'일 '+D[dt.getDay()]+'요일'; hint.classList.toggle('warn',wed)}
+    else{hint.textContent='매주 수요일은 쉽니다.';hint.classList.remove('warn')}
+    nav.setAttribute('aria-disabled',wed?'true':'false');
+    const ds=dt?(dt.getMonth()+1)+'월 '+dt.getDate()+'일('+D[dt.getDay()]+')':'날짜 미정';
+    text='[미무비중식 예약 문의] '+ds+' · '+k.name+' · '+n+'명';
+    $('bk-sum').textContent=dt?(ds+' · '+k.name+' · '+n+'명'):(k.name+' · '+n+'명 · 날짜를 골라 주세요');
+    let money='';
+    if(k.wk){const we=dt&&(dt.getDay()===0||dt.getDay()===6);
+      money=dt?('이 날 최소 이용 금액 '+(we?k.we:k.wk)+'만 원 ('+(we?'토·일':'월~금')+') · 예약금 3만 원은 계산 때 차감')
+              :('최소 이용 금액 월~금 '+k.wk+'만 원 · 토·일 '+k.we+'만 원 · 예약금 3만 원은 계산 때 차감');}
+    $('bk-money').textContent=money;
+  }
+  document.querySelectorAll('input[name="kind"]').forEach(r=>r.addEventListener('change',render));
+  date.addEventListener('change',render); date.addEventListener('input',render);
+  minus.addEventListener('click',()=>{n--;render()}); plus.addEventListener('click',()=>{n++;render()});
+  const toast=$('toast');let tt;
+  function say(s){toast.textContent=s;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2600)}
+  ['go-naver','go-tel','go-dm'].forEach(id=>$(id).addEventListener('click',()=>{
+    try{navigator.clipboard&&navigator.clipboard.writeText(text).then(()=>say('고르신 내용을 복사했어요'),()=>{})}catch(e){}
+  }));
+  render();
+})();
+</script>
+</body>
+</html>
